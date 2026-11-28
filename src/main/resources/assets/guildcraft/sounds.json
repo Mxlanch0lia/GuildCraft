@@ -1,0 +1,32 @@
+{
+  "open": {
+    "sounds": [
+      "guildcraft:open"
+    ]
+  },
+  "close": {
+    "sounds": [
+      "guildcraft:close"
+    ]
+  },
+  "click": {
+    "sounds": [
+      "guildcraft:click"
+    ]
+  },
+  "success": {
+    "sounds": [
+      "guildcraft:success"
+    ]
+  },
+  "error": {
+    "sounds": [
+      "guildcraft:error"
+    ]
+  },
+  "hover": {
+    "sounds": [
+      "guildcraft:hover"
+    ]
+  }
+}
